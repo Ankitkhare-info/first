@@ -11,6 +11,7 @@ const Nav = () => {
       <li><Link to={'/Signup'}>SignUp</Link></li>
       <li><Link to={'/Login'}>Login</Link></li>
       {/* <li><SignedOut/></li>
+      //
       <SignOutButton/> */}
     </ul>
     </div>
